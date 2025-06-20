@@ -1,7 +1,7 @@
 {
-  "name": "tktk-module-name",
+  "name": "automating-agent-workflows",
   "version": "1.0.0",
-  "description": "",
+  "description": "Learn how to transform interactive agent logic into production-ready, automated workflows using DAG-based orchestration with Prefect",
   "scripts": {
     "mdv": "node md-validate.js"
   },
