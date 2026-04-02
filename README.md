@@ -48,7 +48,7 @@ By the end of this module, students will be able to:
 
 ### Course landing pages
 
-- [Fallback](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/Automating-Agent-Workflows/canvas-landing-pages/fallback.html)
+- [Fallback](https://ga-curriculum.github.io/Automating-Agent-Workflows/canvas-landing-pages/fallback.html)
 
 ### Resources
 
@@ -58,4 +58,4 @@ By the end of this module, students will be able to:
 
 ---
 
-**Find a 👾 bug 👾 or have suggestions? [Let us know](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/module-feedback.html)!**
+**Find a 👾 bug 👾 or have suggestions? [Let us know](https://ga-curriculum.github.io/universal-resources-internal/module-feedback.html)!**
